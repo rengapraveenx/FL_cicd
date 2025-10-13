@@ -1,24 +1,11 @@
 {
-  "name": "cicd",
-  "version": "1.0.0",
-  "description": "A new Flutter project.",
-  "main": "index.js",
-  "directories": {
-    "lib": "lib",
-    "test": "test"
-  },
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/rengapraveenx/FL_cicd.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/rengapraveenx/FL_cicd/issues"
-  },
-  "homepage": "https://github.com/rengapraveenx/FL_cicd#readme"
+    "devDependencies": {
+        "@droidsolutions-oss/semantic-release-update-file": "^1.4.0",
+        "@saithodev/semantic-release-backmerge": "^4.0.1",
+        "@semantic-release/changelog": "^6.0.3",
+        "@semantic-release/exec": "^6.0.3",
+        "@semantic-release/git": "^10.0.1",
+        "semantic-release": "^24.2.1",
+        "semantic-release-pub": "^0.10.1"
+    }
 }
