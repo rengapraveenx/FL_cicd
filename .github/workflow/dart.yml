@@ -24,8 +24,8 @@ jobs:
       - name: Install dependencies
         run: dart pub get
 
-      # - name: Build web
-      #   run: flutter build web --release
+      - name: Build web
+        run: flutter build web --release
 
       - name: Build APK
         run: flutter build appbundle --release
